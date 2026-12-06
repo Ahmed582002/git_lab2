@@ -1,3 +1,3 @@
-class HelloWorld {
+class HelloJava {
 	void public printHelloWorld();
 }
