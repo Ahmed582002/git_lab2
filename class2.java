@@ -1,4 +1,4 @@
 class HelloITI {
 	void public printHelloITI();
-	void public printHelloGit();
+	void public printHelloJava();
 }
